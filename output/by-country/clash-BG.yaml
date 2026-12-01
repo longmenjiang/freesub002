@@ -31,62 +31,6 @@ proxies:
   ws-opts:
     path: /ws
     headers:
-      Host: packs.plumstatic.com
-- name: 🇧🇬 BG 03 - dongge
-  type: vless
-  server: 213.183.53.49
-  port: 8465
-  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: packs.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: 213.183.53.49
-- name: 🇧🇬 BG 04 - dongge
-  type: vless
-  server: 213.183.53.49
-  port: 8465
-  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: packs.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: 213.183.53.49
-- name: 🇧🇬 BG 05 - dongge
-  type: vless
-  server: 213.183.53.49
-  port: 8465
-  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: packs.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: 213.183.53.49
-- name: 🇧🇬 BG 06 - dongge
-  type: vless
-  server: 213.183.53.49
-  port: 8465
-  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: packs.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
       Host: 213.183.53.49
 proxy-groups:
 - name: PROXIES
@@ -95,10 +39,6 @@ proxy-groups:
   - AUTO
   - 🇧🇬 BG 01 - dongge
   - 🇧🇬 BG 02 - dongge
-  - 🇧🇬 BG 03 - dongge
-  - 🇧🇬 BG 04 - dongge
-  - 🇧🇬 BG 05 - dongge
-  - 🇧🇬 BG 06 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -106,9 +46,5 @@ proxy-groups:
   proxies:
   - 🇧🇬 BG 01 - dongge
   - 🇧🇬 BG 02 - dongge
-  - 🇧🇬 BG 03 - dongge
-  - 🇧🇬 BG 04 - dongge
-  - 🇧🇬 BG 05 - dongge
-  - 🇧🇬 BG 06 - dongge
 rules:
 - MATCH,PROXIES
