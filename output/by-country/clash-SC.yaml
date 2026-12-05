@@ -6,15 +6,24 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - dongge
   type: vless
-  server: 45.145.56.134
+  server: 45.145.56.87
   port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  uuid: 6ff8a124-831e-457f-b63b-1a87f82fe2cf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: de5.omgcloud.ru
+  servername: de.omgcloud.ru
 - name: 🇸🇨 SC 02 - dongge
   type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 03 - dongge
+  type: vless
   server: 45.145.56.134
   port: 443
   uuid: 881ae950-6a86-491e-aa90-7087d243637c
@@ -22,17 +31,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: de5.omgcloud.ru
-- name: 🇸🇨 SC 03 - dongge
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
 - name: 🇸🇨 SC 04 - dongge
   type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
+- name: 🇸🇨 SC 05 - dongge
+  type: vless
   server: 45.145.56.45
   port: 443
   uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
@@ -40,7 +49,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
-- name: 🇸🇨 SC 05 - dongge
+- name: 🇸🇨 SC 06 - dongge
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
+- name: 🇸🇨 SC 07 - dongge
   type: vless
   server: 45.145.56.134
   port: 443
@@ -59,6 +77,8 @@ proxy-groups:
   - 🇸🇨 SC 03 - dongge
   - 🇸🇨 SC 04 - dongge
   - 🇸🇨 SC 05 - dongge
+  - 🇸🇨 SC 06 - dongge
+  - 🇸🇨 SC 07 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -69,5 +89,7 @@ proxy-groups:
   - 🇸🇨 SC 03 - dongge
   - 🇸🇨 SC 04 - dongge
   - 🇸🇨 SC 05 - dongge
+  - 🇸🇨 SC 06 - dongge
+  - 🇸🇨 SC 07 - dongge
 rules:
 - MATCH,PROXIES
