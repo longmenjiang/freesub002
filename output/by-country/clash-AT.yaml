@@ -14,21 +14,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 - name: 🇦🇹 AT 02 - dongge
-  type: vless
-  server: 185.175.58.196
-  port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v5-4b5.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v5-4b5.pages.dev
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 03 - dongge
   type: vmess
   server: 154.47.19.225
@@ -42,7 +39,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 04 - dongge
   type: ss
-  server: 82.110.60.9
+  server: leviko-at4270.shopingggg.ir
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -59,16 +56,12 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 06 - dongge
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇦🇹 AT 07 - dongge
   type: vmess
   server: 154.47.19.225
@@ -81,13 +74,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 08 - dongge
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: 🇦🇹 AT 09 - dongge
   type: vmess
   server: 154.47.19.225
   port: 1270
@@ -98,6 +84,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇦🇹 AT 09 - dongge
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇦🇹 AT 10 - dongge
   type: vmess
   server: 154.47.19.225
@@ -108,18 +101,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 11 - dongge
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇦🇹 AT 11 - dongge
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
 - name: 🇦🇹 AT 12 - dongge
   type: vmess
   server: 154.47.19.225
@@ -141,7 +130,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇹 AT 14 - dongge
   type: vmess
   server: 154.47.19.225
@@ -165,12 +154,27 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇹 AT 16 - dongge
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 17 - dongge
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -192,6 +196,7 @@ proxy-groups:
   - 🇦🇹 AT 14 - dongge
   - 🇦🇹 AT 15 - dongge
   - 🇦🇹 AT 16 - dongge
+  - 🇦🇹 AT 17 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -213,5 +218,6 @@ proxy-groups:
   - 🇦🇹 AT 14 - dongge
   - 🇦🇹 AT 15 - dongge
   - 🇦🇹 AT 16 - dongge
+  - 🇦🇹 AT 17 - dongge
 rules:
 - MATCH,PROXIES
