@@ -6,21 +6,26 @@ log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - dongge
   type: ss
-  server: 79.127.184.104
+  server: 178.94.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 02 - dongge
-  type: ss
-  server: 79.127.184.75
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: chrome
 - name: 🇨🇭 CH 03 - dongge
   type: ss
-  server: 23.166.88.127
+  server: 23.166.88.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -34,30 +39,54 @@ proxies:
   udp: true
 - name: 🇨🇭 CH 05 - dongge
   type: ss
-  server: 178.94.213.9
+  server: 79.127.184.75
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 06 - dongge
   type: ss
-  server: 23.166.88.189
+  server: 79.127.184.104
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 07 - dongge
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  type: vmess
+  server: 178.94.213.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: chrome
+  servername: 178.94.213.8
+- name: 🇨🇭 CH 08 - dongge
+  type: ss
+  server: 178.94.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 09 - dongge
+  type: vmess
+  server: 178.94.213.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.94.213.8
+- name: 🇨🇭 CH 10 - dongge
+  type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -70,6 +99,9 @@ proxy-groups:
   - 🇨🇭 CH 05 - dongge
   - 🇨🇭 CH 06 - dongge
   - 🇨🇭 CH 07 - dongge
+  - 🇨🇭 CH 08 - dongge
+  - 🇨🇭 CH 09 - dongge
+  - 🇨🇭 CH 10 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -82,5 +114,8 @@ proxy-groups:
   - 🇨🇭 CH 05 - dongge
   - 🇨🇭 CH 06 - dongge
   - 🇨🇭 CH 07 - dongge
+  - 🇨🇭 CH 08 - dongge
+  - 🇨🇭 CH 09 - dongge
+  - 🇨🇭 CH 10 - dongge
 rules:
 - MATCH,PROXIES
