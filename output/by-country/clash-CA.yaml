@@ -5,65 +5,81 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇦 加拿大 (Canada) 01 - dongge
-  type: ss
-  server: 51.79.85.185
-  port: 8118
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 02 - dongge
-  type: ss
-  server: 51.222.136.236
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 03 - dongge
-  type: ss
-  server: 192.99.151.230
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 04 - dongge
-  type: ss
-  server: 134.195.198.163
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: PmCqK98WqhSC
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 05 - dongge
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 06 - dongge
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 07 - dongge
-  type: vless
-  server: 66.70.179.198
-  port: 2053
-  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
-  servername: www.google.com
-  client-fingerprint: firefox
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 02 - dongge
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 03 - dongge
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 04 - dongge
+  type: vmess
+  server: 178.93.212.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 05 - dongge
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 06 - dongge
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 07 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 08 - dongge
   type: vmess
   server: 134.195.196.211
@@ -96,8 +112,8 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 11 - dongge
   type: vmess
-  server: 178.93.212.231
-  port: 11371
+  server: 178.93.212.161
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -107,49 +123,50 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 12 - dongge
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 13 - dongge
-  type: vless
-  server: 66.70.179.198
-  port: 2053
-  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
-  servername: www.google.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 14 - dongge
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 15 - dongge
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 16 - dongge
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 13 - dongge
   type: vmess
   server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 14 - dongge
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 15 - dongge
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 16 - dongge
+  type: vmess
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -159,34 +176,37 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 17 - dongge
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 18 - dongge
   type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 19 - dongge
   type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 20 - dongge
   type: vmess
   server: 134.195.196.211
@@ -198,22 +218,17 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 21 - dongge
-  type: ss
-  server: 51.79.49.116
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 22 - dongge
-  type: vless
-  server: 66.163.113.9
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  type: vmess
+  server: 178.93.212.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: kuruish.org
-- name: 🇨🇦 加拿大 (Canada) 23 - dongge
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 22 - dongge
   type: vmess
   server: 134.195.196.211
   port: 18000
@@ -223,47 +238,9 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 24 - dongge
+- name: 🇨🇦 加拿大 (Canada) 23 - dongge
   type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 25 - dongge
-  type: vmess
-  server: 178.93.212.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 26 - dongge
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 27 - dongge
-  type: ss
-  server: 51.222.12.127
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 28 - dongge
-  type: vmess
-  server: 178.93.212.231
+  server: 178.93.212.159
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -272,9 +249,61 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇨🇦 加拿大 (Canada) 24 - dongge
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 25 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 26 - dongge
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 27 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 28 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 29 - dongge
   type: vmess
-  server: 23.162.200.198
+  server: 134.195.196.211
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -284,6 +313,27 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 30 - dongge
   type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 31 - dongge
+  type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 32 - dongge
+  type: vmess
   server: 178.93.212.231
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -293,26 +343,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 31 - dongge
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 32 - dongge
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 33 - dongge
   type: vmess
   server: 134.195.196.211
@@ -325,52 +355,16 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 34 - dongge
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 35 - dongge
-  type: ss
-  server: 51.222.141.125
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 36 - dongge
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 37 - dongge
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 38 - dongge
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 39 - dongge
   type: vmess
   server: 23.162.200.198
   port: 18000
@@ -380,6 +374,46 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 36 - dongge
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 37 - dongge
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 38 - dongge
+  type: ss
+  server: 51.79.85.185
+  port: 8118
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 39 - dongge
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 40 - dongge
   type: vmess
   server: 134.195.196.211
@@ -391,38 +425,15 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 41 - dongge
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 51.79.49.116
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
   udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 42 - dongge
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 43 - dongge
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 44 - dongge
-  type: vmess
-  server: 178.93.212.231
+  server: 178.93.212.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -431,9 +442,30 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 45 - dongge
+- name: 🇨🇦 加拿大 (Canada) 43 - dongge
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 44 - dongge
   type: vmess
   server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 45 - dongge
+  type: vmess
+  server: 134.195.196.211
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -473,6 +505,28 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 49 - dongge
   type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 50 - dongge
+  type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 51 - dongge
+  type: vmess
   server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
@@ -481,26 +535,9 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 50 - dongge
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 51 - dongge
-  type: ss
-  server: 51.222.155.113
-  port: 5601
-  cipher: aes-256-gcm
-  password: Y6R9pAtvxxzmGC
-  udp: true
 - name: 🇨🇦 加拿大 (Canada) 52 - dongge
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -510,7 +547,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 53 - dongge
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -520,17 +557,18 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 54 - dongge
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 55 - dongge
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -540,25 +578,60 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 56 - dongge
   type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.152
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 57 - dongge
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 58 - dongge
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 59 - dongge
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 60 - dongge
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 61 - dongge
   type: vmess
   server: 134.195.196.211
   port: 18000
@@ -568,7 +641,350 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 59 - dongge
+- name: 🇨🇦 加拿大 (Canada) 62 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 63 - dongge
+  type: vmess
+  server: 178.93.212.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 64 - dongge
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 65 - dongge
+  type: vmess
+  server: 178.93.212.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 66 - dongge
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 67 - dongge
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 68 - dongge
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 69 - dongge
+  type: vmess
+  server: 178.93.212.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 70 - dongge
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 71 - dongge
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 72 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 73 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 74 - dongge
+  type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 75 - dongge
+  type: vmess
+  server: 178.93.212.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 76 - dongge
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 77 - dongge
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 78 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 79 - dongge
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 80 - dongge
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 81 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 82 - dongge
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 83 - dongge
+  type: vmess
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 84 - dongge
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 85 - dongge
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 86 - dongge
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 87 - dongge
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 88 - dongge
+  type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 89 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 90 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 91 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 92 - dongge
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 93 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 94 - dongge
   type: vmess
   server: 23.162.200.198
   port: 18000
@@ -578,7 +994,141 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 60 - dongge
+- name: 🇨🇦 加拿大 (Canada) 95 - dongge
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 96 - dongge
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 97 - dongge
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 98 - dongge
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 99 - dongge
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 100 - dongge
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 101 - dongge
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 102 - dongge
+  type: vmess
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 103 - dongge
+  type: ss
+  server: 51.222.141.125
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 104 - dongge
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 105 - dongge
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 106 - dongge
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 107 - dongge
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 108 - dongge
   type: vmess
   server: 134.195.196.211
   port: 18000
@@ -588,6 +1138,545 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 109 - dongge
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 110 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 111 - dongge
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 112 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 113 - dongge
+  type: vmess
+  server: 178.93.212.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 114 - dongge
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 115 - dongge
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 116 - dongge
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 117 - dongge
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 118 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 119 - dongge
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 120 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 121 - dongge
+  type: vmess
+  server: 178.93.212.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 122 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 123 - dongge
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 124 - dongge
+  type: vmess
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 125 - dongge
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 126 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 127 - dongge
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 128 - dongge
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 129 - dongge
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 130 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 131 - dongge
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 132 - dongge
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 133 - dongge
+  type: vmess
+  server: 178.93.212.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 134 - dongge
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 135 - dongge
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 136 - dongge
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 137 - dongge
+  type: vmess
+  server: 178.93.212.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 138 - dongge
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 139 - dongge
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 140 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 141 - dongge
+  type: ss
+  server: 134.195.198.163
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 142 - dongge
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 143 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 144 - dongge
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 145 - dongge
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 146 - dongge
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 147 - dongge
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 148 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 149 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 150 - dongge
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 151 - dongge
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 152 - dongge
+  type: vmess
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 153 - dongge
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 154 - dongge
+  type: ss
+  server: 192.99.151.230
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 155 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 156 - dongge
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 157 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 158 - dongge
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 159 - dongge
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 160 - dongge
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -653,6 +1742,106 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 58 - dongge
   - 🇨🇦 加拿大 (Canada) 59 - dongge
   - 🇨🇦 加拿大 (Canada) 60 - dongge
+  - 🇨🇦 加拿大 (Canada) 61 - dongge
+  - 🇨🇦 加拿大 (Canada) 62 - dongge
+  - 🇨🇦 加拿大 (Canada) 63 - dongge
+  - 🇨🇦 加拿大 (Canada) 64 - dongge
+  - 🇨🇦 加拿大 (Canada) 65 - dongge
+  - 🇨🇦 加拿大 (Canada) 66 - dongge
+  - 🇨🇦 加拿大 (Canada) 67 - dongge
+  - 🇨🇦 加拿大 (Canada) 68 - dongge
+  - 🇨🇦 加拿大 (Canada) 69 - dongge
+  - 🇨🇦 加拿大 (Canada) 70 - dongge
+  - 🇨🇦 加拿大 (Canada) 71 - dongge
+  - 🇨🇦 加拿大 (Canada) 72 - dongge
+  - 🇨🇦 加拿大 (Canada) 73 - dongge
+  - 🇨🇦 加拿大 (Canada) 74 - dongge
+  - 🇨🇦 加拿大 (Canada) 75 - dongge
+  - 🇨🇦 加拿大 (Canada) 76 - dongge
+  - 🇨🇦 加拿大 (Canada) 77 - dongge
+  - 🇨🇦 加拿大 (Canada) 78 - dongge
+  - 🇨🇦 加拿大 (Canada) 79 - dongge
+  - 🇨🇦 加拿大 (Canada) 80 - dongge
+  - 🇨🇦 加拿大 (Canada) 81 - dongge
+  - 🇨🇦 加拿大 (Canada) 82 - dongge
+  - 🇨🇦 加拿大 (Canada) 83 - dongge
+  - 🇨🇦 加拿大 (Canada) 84 - dongge
+  - 🇨🇦 加拿大 (Canada) 85 - dongge
+  - 🇨🇦 加拿大 (Canada) 86 - dongge
+  - 🇨🇦 加拿大 (Canada) 87 - dongge
+  - 🇨🇦 加拿大 (Canada) 88 - dongge
+  - 🇨🇦 加拿大 (Canada) 89 - dongge
+  - 🇨🇦 加拿大 (Canada) 90 - dongge
+  - 🇨🇦 加拿大 (Canada) 91 - dongge
+  - 🇨🇦 加拿大 (Canada) 92 - dongge
+  - 🇨🇦 加拿大 (Canada) 93 - dongge
+  - 🇨🇦 加拿大 (Canada) 94 - dongge
+  - 🇨🇦 加拿大 (Canada) 95 - dongge
+  - 🇨🇦 加拿大 (Canada) 96 - dongge
+  - 🇨🇦 加拿大 (Canada) 97 - dongge
+  - 🇨🇦 加拿大 (Canada) 98 - dongge
+  - 🇨🇦 加拿大 (Canada) 99 - dongge
+  - 🇨🇦 加拿大 (Canada) 100 - dongge
+  - 🇨🇦 加拿大 (Canada) 101 - dongge
+  - 🇨🇦 加拿大 (Canada) 102 - dongge
+  - 🇨🇦 加拿大 (Canada) 103 - dongge
+  - 🇨🇦 加拿大 (Canada) 104 - dongge
+  - 🇨🇦 加拿大 (Canada) 105 - dongge
+  - 🇨🇦 加拿大 (Canada) 106 - dongge
+  - 🇨🇦 加拿大 (Canada) 107 - dongge
+  - 🇨🇦 加拿大 (Canada) 108 - dongge
+  - 🇨🇦 加拿大 (Canada) 109 - dongge
+  - 🇨🇦 加拿大 (Canada) 110 - dongge
+  - 🇨🇦 加拿大 (Canada) 111 - dongge
+  - 🇨🇦 加拿大 (Canada) 112 - dongge
+  - 🇨🇦 加拿大 (Canada) 113 - dongge
+  - 🇨🇦 加拿大 (Canada) 114 - dongge
+  - 🇨🇦 加拿大 (Canada) 115 - dongge
+  - 🇨🇦 加拿大 (Canada) 116 - dongge
+  - 🇨🇦 加拿大 (Canada) 117 - dongge
+  - 🇨🇦 加拿大 (Canada) 118 - dongge
+  - 🇨🇦 加拿大 (Canada) 119 - dongge
+  - 🇨🇦 加拿大 (Canada) 120 - dongge
+  - 🇨🇦 加拿大 (Canada) 121 - dongge
+  - 🇨🇦 加拿大 (Canada) 122 - dongge
+  - 🇨🇦 加拿大 (Canada) 123 - dongge
+  - 🇨🇦 加拿大 (Canada) 124 - dongge
+  - 🇨🇦 加拿大 (Canada) 125 - dongge
+  - 🇨🇦 加拿大 (Canada) 126 - dongge
+  - 🇨🇦 加拿大 (Canada) 127 - dongge
+  - 🇨🇦 加拿大 (Canada) 128 - dongge
+  - 🇨🇦 加拿大 (Canada) 129 - dongge
+  - 🇨🇦 加拿大 (Canada) 130 - dongge
+  - 🇨🇦 加拿大 (Canada) 131 - dongge
+  - 🇨🇦 加拿大 (Canada) 132 - dongge
+  - 🇨🇦 加拿大 (Canada) 133 - dongge
+  - 🇨🇦 加拿大 (Canada) 134 - dongge
+  - 🇨🇦 加拿大 (Canada) 135 - dongge
+  - 🇨🇦 加拿大 (Canada) 136 - dongge
+  - 🇨🇦 加拿大 (Canada) 137 - dongge
+  - 🇨🇦 加拿大 (Canada) 138 - dongge
+  - 🇨🇦 加拿大 (Canada) 139 - dongge
+  - 🇨🇦 加拿大 (Canada) 140 - dongge
+  - 🇨🇦 加拿大 (Canada) 141 - dongge
+  - 🇨🇦 加拿大 (Canada) 142 - dongge
+  - 🇨🇦 加拿大 (Canada) 143 - dongge
+  - 🇨🇦 加拿大 (Canada) 144 - dongge
+  - 🇨🇦 加拿大 (Canada) 145 - dongge
+  - 🇨🇦 加拿大 (Canada) 146 - dongge
+  - 🇨🇦 加拿大 (Canada) 147 - dongge
+  - 🇨🇦 加拿大 (Canada) 148 - dongge
+  - 🇨🇦 加拿大 (Canada) 149 - dongge
+  - 🇨🇦 加拿大 (Canada) 150 - dongge
+  - 🇨🇦 加拿大 (Canada) 151 - dongge
+  - 🇨🇦 加拿大 (Canada) 152 - dongge
+  - 🇨🇦 加拿大 (Canada) 153 - dongge
+  - 🇨🇦 加拿大 (Canada) 154 - dongge
+  - 🇨🇦 加拿大 (Canada) 155 - dongge
+  - 🇨🇦 加拿大 (Canada) 156 - dongge
+  - 🇨🇦 加拿大 (Canada) 157 - dongge
+  - 🇨🇦 加拿大 (Canada) 158 - dongge
+  - 🇨🇦 加拿大 (Canada) 159 - dongge
+  - 🇨🇦 加拿大 (Canada) 160 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -718,5 +1907,105 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 58 - dongge
   - 🇨🇦 加拿大 (Canada) 59 - dongge
   - 🇨🇦 加拿大 (Canada) 60 - dongge
+  - 🇨🇦 加拿大 (Canada) 61 - dongge
+  - 🇨🇦 加拿大 (Canada) 62 - dongge
+  - 🇨🇦 加拿大 (Canada) 63 - dongge
+  - 🇨🇦 加拿大 (Canada) 64 - dongge
+  - 🇨🇦 加拿大 (Canada) 65 - dongge
+  - 🇨🇦 加拿大 (Canada) 66 - dongge
+  - 🇨🇦 加拿大 (Canada) 67 - dongge
+  - 🇨🇦 加拿大 (Canada) 68 - dongge
+  - 🇨🇦 加拿大 (Canada) 69 - dongge
+  - 🇨🇦 加拿大 (Canada) 70 - dongge
+  - 🇨🇦 加拿大 (Canada) 71 - dongge
+  - 🇨🇦 加拿大 (Canada) 72 - dongge
+  - 🇨🇦 加拿大 (Canada) 73 - dongge
+  - 🇨🇦 加拿大 (Canada) 74 - dongge
+  - 🇨🇦 加拿大 (Canada) 75 - dongge
+  - 🇨🇦 加拿大 (Canada) 76 - dongge
+  - 🇨🇦 加拿大 (Canada) 77 - dongge
+  - 🇨🇦 加拿大 (Canada) 78 - dongge
+  - 🇨🇦 加拿大 (Canada) 79 - dongge
+  - 🇨🇦 加拿大 (Canada) 80 - dongge
+  - 🇨🇦 加拿大 (Canada) 81 - dongge
+  - 🇨🇦 加拿大 (Canada) 82 - dongge
+  - 🇨🇦 加拿大 (Canada) 83 - dongge
+  - 🇨🇦 加拿大 (Canada) 84 - dongge
+  - 🇨🇦 加拿大 (Canada) 85 - dongge
+  - 🇨🇦 加拿大 (Canada) 86 - dongge
+  - 🇨🇦 加拿大 (Canada) 87 - dongge
+  - 🇨🇦 加拿大 (Canada) 88 - dongge
+  - 🇨🇦 加拿大 (Canada) 89 - dongge
+  - 🇨🇦 加拿大 (Canada) 90 - dongge
+  - 🇨🇦 加拿大 (Canada) 91 - dongge
+  - 🇨🇦 加拿大 (Canada) 92 - dongge
+  - 🇨🇦 加拿大 (Canada) 93 - dongge
+  - 🇨🇦 加拿大 (Canada) 94 - dongge
+  - 🇨🇦 加拿大 (Canada) 95 - dongge
+  - 🇨🇦 加拿大 (Canada) 96 - dongge
+  - 🇨🇦 加拿大 (Canada) 97 - dongge
+  - 🇨🇦 加拿大 (Canada) 98 - dongge
+  - 🇨🇦 加拿大 (Canada) 99 - dongge
+  - 🇨🇦 加拿大 (Canada) 100 - dongge
+  - 🇨🇦 加拿大 (Canada) 101 - dongge
+  - 🇨🇦 加拿大 (Canada) 102 - dongge
+  - 🇨🇦 加拿大 (Canada) 103 - dongge
+  - 🇨🇦 加拿大 (Canada) 104 - dongge
+  - 🇨🇦 加拿大 (Canada) 105 - dongge
+  - 🇨🇦 加拿大 (Canada) 106 - dongge
+  - 🇨🇦 加拿大 (Canada) 107 - dongge
+  - 🇨🇦 加拿大 (Canada) 108 - dongge
+  - 🇨🇦 加拿大 (Canada) 109 - dongge
+  - 🇨🇦 加拿大 (Canada) 110 - dongge
+  - 🇨🇦 加拿大 (Canada) 111 - dongge
+  - 🇨🇦 加拿大 (Canada) 112 - dongge
+  - 🇨🇦 加拿大 (Canada) 113 - dongge
+  - 🇨🇦 加拿大 (Canada) 114 - dongge
+  - 🇨🇦 加拿大 (Canada) 115 - dongge
+  - 🇨🇦 加拿大 (Canada) 116 - dongge
+  - 🇨🇦 加拿大 (Canada) 117 - dongge
+  - 🇨🇦 加拿大 (Canada) 118 - dongge
+  - 🇨🇦 加拿大 (Canada) 119 - dongge
+  - 🇨🇦 加拿大 (Canada) 120 - dongge
+  - 🇨🇦 加拿大 (Canada) 121 - dongge
+  - 🇨🇦 加拿大 (Canada) 122 - dongge
+  - 🇨🇦 加拿大 (Canada) 123 - dongge
+  - 🇨🇦 加拿大 (Canada) 124 - dongge
+  - 🇨🇦 加拿大 (Canada) 125 - dongge
+  - 🇨🇦 加拿大 (Canada) 126 - dongge
+  - 🇨🇦 加拿大 (Canada) 127 - dongge
+  - 🇨🇦 加拿大 (Canada) 128 - dongge
+  - 🇨🇦 加拿大 (Canada) 129 - dongge
+  - 🇨🇦 加拿大 (Canada) 130 - dongge
+  - 🇨🇦 加拿大 (Canada) 131 - dongge
+  - 🇨🇦 加拿大 (Canada) 132 - dongge
+  - 🇨🇦 加拿大 (Canada) 133 - dongge
+  - 🇨🇦 加拿大 (Canada) 134 - dongge
+  - 🇨🇦 加拿大 (Canada) 135 - dongge
+  - 🇨🇦 加拿大 (Canada) 136 - dongge
+  - 🇨🇦 加拿大 (Canada) 137 - dongge
+  - 🇨🇦 加拿大 (Canada) 138 - dongge
+  - 🇨🇦 加拿大 (Canada) 139 - dongge
+  - 🇨🇦 加拿大 (Canada) 140 - dongge
+  - 🇨🇦 加拿大 (Canada) 141 - dongge
+  - 🇨🇦 加拿大 (Canada) 142 - dongge
+  - 🇨🇦 加拿大 (Canada) 143 - dongge
+  - 🇨🇦 加拿大 (Canada) 144 - dongge
+  - 🇨🇦 加拿大 (Canada) 145 - dongge
+  - 🇨🇦 加拿大 (Canada) 146 - dongge
+  - 🇨🇦 加拿大 (Canada) 147 - dongge
+  - 🇨🇦 加拿大 (Canada) 148 - dongge
+  - 🇨🇦 加拿大 (Canada) 149 - dongge
+  - 🇨🇦 加拿大 (Canada) 150 - dongge
+  - 🇨🇦 加拿大 (Canada) 151 - dongge
+  - 🇨🇦 加拿大 (Canada) 152 - dongge
+  - 🇨🇦 加拿大 (Canada) 153 - dongge
+  - 🇨🇦 加拿大 (Canada) 154 - dongge
+  - 🇨🇦 加拿大 (Canada) 155 - dongge
+  - 🇨🇦 加拿大 (Canada) 156 - dongge
+  - 🇨🇦 加拿大 (Canada) 157 - dongge
+  - 🇨🇦 加拿大 (Canada) 158 - dongge
+  - 🇨🇦 加拿大 (Canada) 159 - dongge
+  - 🇨🇦 加拿大 (Canada) 160 - dongge
 rules:
 - MATCH,PROXIES
