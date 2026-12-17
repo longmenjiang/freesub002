@@ -16,13 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: 149.34.243.244
 - name: 🇮🇪 IE 02 - dongge
-  type: ss
-  server: 34.242.223.63
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: 🇮🇪 IE 03 - dongge
   type: vmess
   server: 149.34.243.244
   port: 1270
@@ -33,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 149.34.243.244
-- name: 🇮🇪 IE 04 - dongge
+- name: 🇮🇪 IE 03 - dongge
   type: ss
   server: 151.245.149.18
   port: 19999
@@ -48,7 +41,6 @@ proxy-groups:
   - 🇮🇪 IE 01 - dongge
   - 🇮🇪 IE 02 - dongge
   - 🇮🇪 IE 03 - dongge
-  - 🇮🇪 IE 04 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -57,6 +49,5 @@ proxy-groups:
   - 🇮🇪 IE 01 - dongge
   - 🇮🇪 IE 02 - dongge
   - 🇮🇪 IE 03 - dongge
-  - 🇮🇪 IE 04 - dongge
 rules:
 - MATCH,PROXIES

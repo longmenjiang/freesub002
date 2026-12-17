@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇸🇰 SK 01 - dongge
   type: vmess
-  server: 178.83.150.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.83.150.6
-- name: 🇸🇰 SK 02 - dongge
-  type: vmess
   server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,7 +15,36 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇸🇰 SK 02 - dongge
+  type: vmess
+  server: 178.83.150.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇸🇰 SK 03 - dongge
+  type: ss
+  server: 217.79.119.67
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇰 SK 04 - dongge
+  type: vmess
+  server: 178.83.150.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.83.150.6
+- name: 🇸🇰 SK 05 - dongge
   type: vmess
   server: 178.83.150.8
   port: 1270
@@ -45,6 +63,8 @@ proxy-groups:
   - 🇸🇰 SK 01 - dongge
   - 🇸🇰 SK 02 - dongge
   - 🇸🇰 SK 03 - dongge
+  - 🇸🇰 SK 04 - dongge
+  - 🇸🇰 SK 05 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +73,7 @@ proxy-groups:
   - 🇸🇰 SK 01 - dongge
   - 🇸🇰 SK 02 - dongge
   - 🇸🇰 SK 03 - dongge
+  - 🇸🇰 SK 04 - dongge
+  - 🇸🇰 SK 05 - dongge
 rules:
 - MATCH,PROXIES

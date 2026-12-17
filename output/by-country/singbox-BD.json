@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇩 BD 01 - dongge",
+        "🇧🇩 BD 02 - dongge",
+        "🇧🇩 BD 03 - dongge",
+        "🇧🇩 BD 04 - dongge",
+        "🇧🇩 BD 05 - dongge",
+        "🇧🇩 BD 06 - dongge",
+        "🇧🇩 BD 07 - dongge",
+        "🇧🇩 BD 08 - dongge",
+        "🇧🇩 BD 09 - dongge"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇩 BD 01 - dongge",
+        "🇧🇩 BD 02 - dongge",
+        "🇧🇩 BD 03 - dongge",
+        "🇧🇩 BD 04 - dongge",
+        "🇧🇩 BD 05 - dongge",
+        "🇧🇩 BD 06 - dongge",
+        "🇧🇩 BD 07 - dongge",
+        "🇧🇩 BD 08 - dongge",
+        "🇧🇩 BD 09 - dongge"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
