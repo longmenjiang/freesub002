@@ -6,18 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇴 CO 01 - dongge",
-        "🇨🇴 CO 02 - dongge",
-        "🇨🇴 CO 03 - dongge"
+        "🇱🇹 LT 01 - dongge",
+        "🇱🇹 LT 02 - dongge",
+        "🇱🇹 LT 03 - dongge"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇴 CO 01 - dongge",
-        "🇨🇴 CO 02 - dongge",
-        "🇨🇴 CO 03 - dongge"
+        "🇱🇹 LT 01 - dongge",
+        "🇱🇹 LT 02 - dongge",
+        "🇱🇹 LT 03 - dongge"
       ],
       "url": "https://www.google.com/generate_204"
     },
