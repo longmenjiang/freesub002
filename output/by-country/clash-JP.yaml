@@ -5,19 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - dongge
-  type: ss
-  server: 8.216.9.217
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 02 - dongge
-  type: ss
-  server: 8.211.130.59
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 82.47.148.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 03 - dongge
   type: vmess
   server: 82.47.148.24
@@ -31,99 +39,23 @@ proxies:
   servername: ''
 - name: 🇯🇵 日本 (Japan) 04 - dongge
   type: ss
-  server: 47.91.15.111
+  server: 8.216.6.19
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 05 - dongge
-  type: ss
-  server: 47.74.18.249
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 163.8.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 06 - dongge
-  type: ss
-  server: 8.216.17.52
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 07 - dongge
-  type: ss
-  server: 8.216.17.19
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 08 - dongge
-  type: vmess
-  server: 82.47.148.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 09 - dongge
-  type: vmess
-  server: 82.47.148.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 10 - dongge
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 11 - dongge
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 12 - dongge
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: None
-- name: 🇯🇵 日本 (Japan) 13 - dongge
-  type: ss
-  server: 8.209.197.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 14 - dongge
   type: vmess
   server: 82.47.148.24
   port: 11371
@@ -134,28 +66,121 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇯🇵 日本 (Japan) 07 - dongge
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 08 - dongge
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 09 - dongge
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 10 - dongge
+  type: vmess
+  server: 163.8.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 11 - dongge
+  type: vmess
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 168.138.43.75
+- name: 🇯🇵 日本 (Japan) 12 - dongge
+  type: vmess
+  server: 163.8.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 13 - dongge
+  type: ss
+  server: 8.216.1.127
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 14 - dongge
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
 - name: 🇯🇵 日本 (Japan) 15 - dongge
-  type: ss
-  server: 8.216.15.30
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 163.8.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 16 - dongge
-  type: ss
-  server: 8.216.6.223
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 82.47.148.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 17 - dongge
-  type: ss
-  server: 8.216.9.154
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 18 - dongge
   type: vmess
   server: 82.47.148.15
   port: 11371
@@ -166,16 +191,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 19 - dongge
-  type: vless
-  server: 85.234.83.253
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 85.234.83.253
-- name: 🇯🇵 日本 (Japan) 20 - dongge
+- name: 🇯🇵 日本 (Japan) 18 - dongge
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -190,16 +206,20 @@ proxies:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 21 - dongge
-  type: ss
-  server: 47.74.17.125
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 22 - dongge
+- name: 🇯🇵 日本 (Japan) 19 - dongge
   type: vmess
-  server: 82.47.148.26
+  server: 82.47.148.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 20 - dongge
+  type: vmess
+  server: 163.8.44.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -208,9 +228,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇯🇵 日本 (Japan) 21 - dongge
+  type: vmess
+  server: 163.8.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 22 - dongge
+  type: ss
+  server: 8.216.9.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - name: 🇯🇵 日本 (Japan) 23 - dongge
   type: vmess
-  server: 82.47.148.8
+  server: 82.47.148.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -220,36 +258,72 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇯🇵 日本 (Japan) 24 - dongge
-  type: ss
-  server: 8.216.8.0
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 82.47.148.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 25 - dongge
   type: ss
-  server: 8.216.17.189
-  port: 5555
+  server: 8.216.17.86
+  port: 6666
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 26 - dongge
   type: ss
-  server: 8.216.18.189
+  server: 8.216.9.41
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 27 - dongge
+  type: vmess
+  server: 163.8.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 28 - dongge
   type: ss
-  server: 8.216.11.25
+  server: 8.216.18.167
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 28 - dongge
+- name: 🇯🇵 日本 (Japan) 29 - dongge
+  type: ss
+  server: 8.209.249.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 30 - dongge
+  type: ss
+  server: 8.216.17.52
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 31 - dongge
+  type: ss
+  server: 8.209.249.205
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 32 - dongge
   type: vmess
-  server: 82.47.148.6
+  server: 82.47.148.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -258,28 +332,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 29 - dongge
-  type: vless
-  server: 104.18.0.1
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 30 - dongge
+- name: 🇯🇵 日本 (Japan) 33 - dongge
   type: ss
-  server: 47.245.42.226
+  server: 8.211.174.60
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 31 - dongge
+- name: 🇯🇵 日本 (Japan) 34 - dongge
+  type: vmess
+  server: 163.8.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 35 - dongge
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -294,9 +365,9 @@ proxies:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: ''
-- name: 🇯🇵 日本 (Japan) 32 - dongge
+- name: 🇯🇵 日本 (Japan) 36 - dongge
   type: vmess
-  server: 163.8.44.8
+  server: 82.47.148.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -305,58 +376,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 33 - dongge
-  type: ss
-  server: 8.211.128.146
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 34 - dongge
-  type: vless
-  server: 85.234.83.253
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 85.234.83.253
-- name: 🇯🇵 日本 (Japan) 35 - dongge
-  type: ss
-  server: 47.74.9.21
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 36 - dongge
-  type: ss
-  server: 8.216.18.173
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
 - name: 🇯🇵 日本 (Japan) 37 - dongge
   type: ss
-  server: 8.216.15.55
+  server: 47.74.49.154
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 38 - dongge
   type: vmess
-  server: 82.47.148.24
-  port: 11371
+  server: 82.47.148.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 39 - dongge
   type: vmess
-  server: 82.47.148.33
-  port: 11371
+  server: 82.47.148.26
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -374,8 +415,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 41 - dongge
+  type: vmess
+  server: 82.47.148.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 42 - dongge
   type: vmess
   server: 82.47.148.6
   port: 11371
@@ -386,46 +438,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 42 - dongge
-  type: ss
-  server: 8.216.9.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
 - name: 🇯🇵 日本 (Japan) 43 - dongge
-  type: ss
-  server: 8.209.236.164
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 44 - dongge
-  type: ss
-  server: 84.247.155.196
-  port: 443
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-  udp: true
-- name: 🇯🇵 日本 (Japan) 45 - dongge
-  type: vmess
-  server: 163.8.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 46 - dongge
-  type: ss
-  server: 8.216.1.127
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 47 - dongge
   type: vmess
   server: 82.47.148.33
   port: 11371
@@ -435,15 +448,33 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 48 - dongge
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 44 - dongge
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 45 - dongge
   type: ss
-  server: 8.216.9.142
+  server: 8.216.8.185
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 49 - dongge
+- name: 🇯🇵 日本 (Japan) 46 - dongge
+  type: ss
+  server: 163.8.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 (Japan) 47 - dongge
   type: vmess
   server: 163.8.44.8
   port: 1270
@@ -453,8 +484,130 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 48 - dongge
+  type: ss
+  server: 8.216.11.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 49 - dongge
+  type: vmess
+  server: 82.47.148.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
 - name: 🇯🇵 日本 (Japan) 50 - dongge
+  type: ss
+  server: 47.74.40.243
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 51 - dongge
+  type: ss
+  server: 8.209.222.150
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 52 - dongge
+  type: vmess
+  server: 82.47.148.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 53 - dongge
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 54 - dongge
+  type: ss
+  server: 8.216.18.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 55 - dongge
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 56 - dongge
+  type: vmess
+  server: 163.8.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 57 - dongge
+  type: ss
+  server: 8.209.198.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 58 - dongge
+  type: ss
+  server: 8.209.245.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 59 - dongge
+  type: ss
+  server: 8.216.9.15
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 60 - dongge
+  type: ss
+  server: 8.216.9.42
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 61 - dongge
+  type: vmess
+  server: 82.47.148.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 62 - dongge
   type: vmess
   server: 82.47.148.24
   port: 11371
@@ -465,7 +618,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 51 - dongge
+- name: 🇯🇵 日本 (Japan) 63 - dongge
   type: vmess
   server: 163.8.44.8
   port: 1270
@@ -476,111 +629,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 163.8.44.8
-- name: 🇯🇵 日本 (Japan) 52 - dongge
-  type: ss
-  server: 8.216.9.42
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 53 - dongge
+- name: 🇯🇵 日本 (Japan) 64 - dongge
   type: vmess
-  server: 163.8.44.8
+  server: 163.8.44.17
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 54 - dongge
-  type: ss
-  server: 8.209.221.90
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 55 - dongge
-  type: ss
-  server: 8.216.18.167
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 56 - dongge
-  type: ss
-  server: 47.74.49.154
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 57 - dongge
-  type: vmess
-  server: 82.47.148.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 58 - dongge
-  type: vmess
-  server: 82.47.148.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 59 - dongge
-  type: vmess
-  server: 163.8.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 60 - dongge
-  type: vmess
-  server: 163.8.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 61 - dongge
-  type: vmess
-  server: 82.47.148.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 62 - dongge
-  type: ss
-  server: 8.216.10.204
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 63 - dongge
-  type: vmess
-  server: 82.47.148.24
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -588,10 +640,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 64 - dongge
+- name: 🇯🇵 日本 (Japan) 65 - dongge
+  type: ss
+  server: 8.216.4.146
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 66 - dongge
   type: vmess
-  server: 82.47.148.24
-  port: 11371
+  server: 82.47.148.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -599,28 +658,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 65 - dongge
-  type: ss
-  server: 8.216.8.185
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 66 - dongge
-  type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 168.138.43.75
 - name: 🇯🇵 日本 (Japan) 67 - dongge
   type: vmess
   server: 163.8.44.8
@@ -633,12 +670,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇯🇵 日本 (Japan) 68 - dongge
-  type: ss
-  server: 8.216.17.86
-  port: 6666
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 82.47.148.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 69 - dongge
   type: vmess
   server: 82.47.148.24
@@ -649,25 +690,25 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 70 - dongge
-  type: ss
-  server: 47.74.0.207
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 71 - dongge
   type: vmess
-  server: 163.8.44.8
-  port: 1270
+  server: 82.47.148.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 71 - dongge
+  type: ss
+  server: 47.245.40.193
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - name: 🇯🇵 日本 (Japan) 72 - dongge
   type: vmess
   server: 163.8.44.8
@@ -681,42 +722,14 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 73 - dongge
   type: ss
-  server: 8.216.15.46
-  port: 5555
+  server: 84.247.155.196
+  port: 443
   cipher: aes-256-gcm
-  password: '123456'
+  password: 3eOFeNssde7PYYMv
   udp: true
 - name: 🇯🇵 日本 (Japan) 74 - dongge
-  type: ss
-  server: 8.211.129.80
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 75 - dongge
-  type: ss
-  server: 8.216.9.41
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 76 - dongge
-  type: ss
-  server: 8.209.198.176
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 77 - dongge
-  type: ss
-  server: 8.209.249.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 78 - dongge
   type: vmess
-  server: 163.8.44.17
+  server: 163.8.44.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -725,16 +738,44 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇯🇵 日本 (Japan) 75 - dongge
+  type: ss
+  server: 8.216.6.223
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 76 - dongge
+  type: ss
+  server: 8.216.8.135
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 77 - dongge
+  type: ss
+  server: 47.91.2.13
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 78 - dongge
+  type: ss
+  server: 163.8.44.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇯🇵 日本 (Japan) 79 - dongge
   type: ss
-  server: 47.74.40.77
+  server: 47.245.42.226
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 80 - dongge
   type: ss
-  server: 8.216.9.151
+  server: 8.216.18.173
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -749,8 +790,44 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 163.8.44.8
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 82 - dongge
+  type: ss
+  server: 8.211.174.191
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 83 - dongge
+  type: ss
+  server: 47.74.18.249
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 84 - dongge
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 85 - dongge
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 86 - dongge
   type: vmess
   server: 163.8.44.8
   port: 1270
@@ -761,18 +838,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 83 - dongge
+- name: 🇯🇵 日本 (Japan) 87 - dongge
+  type: vmess
+  server: 163.8.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 88 - dongge
   type: ss
-  server: 8.209.199.75
+  server: 47.91.15.111
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 84 - dongge
+- name: 🇯🇵 日本 (Japan) 89 - dongge
   type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
+  server: 172.111.146.64
+  port: 80
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
   alterId: 0
   cipher: auto
   udp: true
@@ -780,35 +868,32 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    path: /vmess/
     headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 85 - dongge
+      Host: zoom.us
+- name: 🇯🇵 日本 (Japan) 90 - dongge
   type: vmess
-  server: 163.8.44.8
-  port: 1270
+  server: 82.47.148.33
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 86 - dongge
-  type: ss
-  server: 8.216.14.94
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  servername: 82.47.148.33
+- name: 🇯🇵 日本 (Japan) 91 - dongge
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇯🇵 日本 (Japan) 87 - dongge
-  type: ss
-  server: 47.74.24.29
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 88 - dongge
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.148.33
+- name: 🇯🇵 日本 (Japan) 92 - dongge
   type: vmess
   server: 163.8.44.8
   port: 1270
@@ -819,17 +904,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 89 - dongge
-  type: vmess
-  server: 141.11.139.102
-  port: 32515
-  uuid: 081dbf5a-d8b6-40c8-96f8-3c4ca9f50442
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 90 - dongge
+- name: 🇯🇵 日本 (Japan) 93 - dongge
   type: vmess
   server: 82.47.148.24
   port: 11371
@@ -839,24 +914,20 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 91 - dongge
-  type: ss
-  server: 8.216.0.168
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 92 - dongge
-  type: ss
-  server: 8.211.154.126
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 93 - dongge
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 94 - dongge
   type: vmess
-  server: 82.47.148.15
+  server: 141.11.139.102
+  port: 32515
+  uuid: 081dbf5a-d8b6-40c8-96f8-3c4ca9f50442
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 95 - dongge
+  type: vmess
+  server: 82.47.148.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -865,7 +936,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 94 - dongge
+- name: 🇯🇵 日本 (Japan) 96 - dongge
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -879,98 +950,10 @@ proxies:
   ws-opts:
     path: /vless
     headers:
-      Host: 168.110.63.247
-- name: 🇯🇵 日本 (Japan) 95 - dongge
-  type: ss
-  server: 8.209.253.213
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 96 - dongge
-  type: vmess
-  server: 82.47.148.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+      Host: None
 - name: 🇯🇵 日本 (Japan) 97 - dongge
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 98 - dongge
-  type: vless
-  server: 85.234.83.253
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 85.234.83.253
-- name: 🇯🇵 日本 (Japan) 99 - dongge
   type: ss
-  server: 47.74.40.243
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 100 - dongge
-  type: ss
-  server: 8.216.8.135
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 101 - dongge
-  type: ss
-  server: 8.211.132.94
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 102 - dongge
-  type: vmess
-  server: 82.47.148.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 103 - dongge
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 104 - dongge
-  type: ss
-  server: 163.8.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇯🇵 日本 (Japan) 105 - dongge
-  type: ss
-  server: 47.91.29.60
+  server: 8.209.221.90
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -1077,14 +1060,6 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 95 - dongge
   - 🇯🇵 日本 (Japan) 96 - dongge
   - 🇯🇵 日本 (Japan) 97 - dongge
-  - 🇯🇵 日本 (Japan) 98 - dongge
-  - 🇯🇵 日本 (Japan) 99 - dongge
-  - 🇯🇵 日本 (Japan) 100 - dongge
-  - 🇯🇵 日本 (Japan) 101 - dongge
-  - 🇯🇵 日本 (Japan) 102 - dongge
-  - 🇯🇵 日本 (Japan) 103 - dongge
-  - 🇯🇵 日本 (Japan) 104 - dongge
-  - 🇯🇵 日本 (Japan) 105 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1187,13 +1162,5 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 95 - dongge
   - 🇯🇵 日本 (Japan) 96 - dongge
   - 🇯🇵 日本 (Japan) 97 - dongge
-  - 🇯🇵 日本 (Japan) 98 - dongge
-  - 🇯🇵 日本 (Japan) 99 - dongge
-  - 🇯🇵 日本 (Japan) 100 - dongge
-  - 🇯🇵 日本 (Japan) 101 - dongge
-  - 🇯🇵 日本 (Japan) 102 - dongge
-  - 🇯🇵 日本 (Japan) 103 - dongge
-  - 🇯🇵 日本 (Japan) 104 - dongge
-  - 🇯🇵 日本 (Japan) 105 - dongge
 rules:
 - MATCH,PROXIES

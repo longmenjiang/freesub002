@@ -18,6 +18,20 @@ proxies:
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
+- name: 🇫🇮 FI 03 - dongge
+  type: vless
+  server: 185.178.208.167
+  port: 443
+  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: trx.tools
+  network: ws
+  ws-opts:
+    path: /api/v2/partner-ddg/
+    headers:
+      Host: s677777.autokupol.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -25,6 +39,7 @@ proxy-groups:
   - AUTO
   - 🇫🇮 FI 01 - dongge
   - 🇫🇮 FI 02 - dongge
+  - 🇫🇮 FI 03 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -32,5 +47,6 @@ proxy-groups:
   proxies:
   - 🇫🇮 FI 01 - dongge
   - 🇫🇮 FI 02 - dongge
+  - 🇫🇮 FI 03 - dongge
 rules:
 - MATCH,PROXIES
