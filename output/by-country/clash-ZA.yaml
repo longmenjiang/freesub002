@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - dongge
-  type: vmess
-  server: 217.217.207.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 102.133.229.172
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: YY8xh7yRmHQmwqWf
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇿🇦 ZA 02 - dongge
   type: ss
   server: 102.133.165.160
@@ -29,6 +25,39 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
+- name: 🇿🇦 ZA 04 - dongge
+  type: vmess
+  server: 217.217.207.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.217.207.17
+- name: 🇿🇦 ZA 05 - dongge
+  type: vmess
+  server: 217.217.207.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇿🇦 ZA 06 - dongge
+  type: vmess
+  server: 217.217.207.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.217.207.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +66,9 @@ proxy-groups:
   - 🇿🇦 ZA 01 - dongge
   - 🇿🇦 ZA 02 - dongge
   - 🇿🇦 ZA 03 - dongge
+  - 🇿🇦 ZA 04 - dongge
+  - 🇿🇦 ZA 05 - dongge
+  - 🇿🇦 ZA 06 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -45,5 +77,8 @@ proxy-groups:
   - 🇿🇦 ZA 01 - dongge
   - 🇿🇦 ZA 02 - dongge
   - 🇿🇦 ZA 03 - dongge
+  - 🇿🇦 ZA 04 - dongge
+  - 🇿🇦 ZA 05 - dongge
+  - 🇿🇦 ZA 06 - dongge
 rules:
 - MATCH,PROXIES
