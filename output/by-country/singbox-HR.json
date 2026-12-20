@@ -6,16 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇷 HR 01 - dongge",
-        "🇭🇷 HR 02 - dongge"
+        "🇭🇷 HR 01 - dongge"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇷 HR 01 - dongge",
-        "🇭🇷 HR 02 - dongge"
+        "🇭🇷 HR 01 - dongge"
       ],
       "url": "https://www.google.com/generate_204"
     },
