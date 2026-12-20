@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - dongge"
+        "🇦🇱 AL 01 - dongge",
+        "🇦🇱 AL 02 - dongge",
+        "🇦🇱 AL 03 - dongge",
+        "🇦🇱 AL 04 - dongge"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - dongge"
+        "🇦🇱 AL 01 - dongge",
+        "🇦🇱 AL 02 - dongge",
+        "🇦🇱 AL 03 - dongge",
+        "🇦🇱 AL 04 - dongge"
       ],
       "url": "https://www.google.com/generate_204"
     },
