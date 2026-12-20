@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇳🇬 NG 01 - dongge",
+        "🇳🇬 NG 02 - dongge",
+        "🇳🇬 NG 03 - dongge"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇳🇬 NG 01 - dongge",
+        "🇳🇬 NG 02 - dongge",
+        "🇳🇬 NG 03 - dongge"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

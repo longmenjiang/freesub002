@@ -5,18 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 RO 01 - dongge
-  type: vless
-  server: 45.43.206.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇷🇴 RO 02 - dongge
   type: vmess
   server: 172.111.130.6
   port: 11371
@@ -27,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇷🇴 RO 03 - dongge
+- name: 🇷🇴 RO 02 - dongge
   type: vmess
   server: 172.111.130.8
   port: 1270
@@ -45,7 +33,6 @@ proxy-groups:
   - AUTO
   - 🇷🇴 RO 01 - dongge
   - 🇷🇴 RO 02 - dongge
-  - 🇷🇴 RO 03 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,6 +40,5 @@ proxy-groups:
   proxies:
   - 🇷🇴 RO 01 - dongge
   - 🇷🇴 RO 02 - dongge
-  - 🇷🇴 RO 03 - dongge
 rules:
 - MATCH,PROXIES
