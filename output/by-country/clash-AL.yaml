@@ -33,6 +33,15 @@ proxies:
   servername: y0ag4t.qevdul.ir
 - name: 🇦🇱 AL 04 - dongge
   type: vless
+  server: 78.232.2.237
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: y0ag4t.qevdul.ir
+- name: 🇦🇱 AL 05 - dongge
+  type: vless
   server: 78.232.4.117
   port: 443
   uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
@@ -49,6 +58,7 @@ proxy-groups:
   - 🇦🇱 AL 02 - dongge
   - 🇦🇱 AL 03 - dongge
   - 🇦🇱 AL 04 - dongge
+  - 🇦🇱 AL 05 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,5 +68,6 @@ proxy-groups:
   - 🇦🇱 AL 02 - dongge
   - 🇦🇱 AL 03 - dongge
   - 🇦🇱 AL 04 - dongge
+  - 🇦🇱 AL 05 - dongge
 rules:
 - MATCH,PROXIES
