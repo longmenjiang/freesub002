@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇧🇩 BD 01 - dongge
   type: vmess
-  server: 155.117.215.8
+  server: 155.117.215.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -16,16 +16,20 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇩 BD 02 - dongge
-  type: ss
-  server: 155.117.215.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 03 - dongge
   type: vmess
   server: 155.117.215.8
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇩 BD 03 - dongge
+  type: vmess
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -35,8 +39,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 04 - dongge
   type: vmess
-  server: 155.117.215.17
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -46,8 +50,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 05 - dongge
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -57,15 +61,15 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 06 - dongge
   type: vmess
-  server: 155.117.215.17
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 07 - dongge
   type: vmess
   server: 155.117.215.8
@@ -87,10 +91,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 09 - dongge
   type: vmess
-  server: 155.117.215.8
+  server: 155.117.215.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -101,8 +105,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 10 - dongge
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -111,16 +115,20 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇩 BD 11 - dongge
-  type: ss
-  server: 155.117.215.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 12 - dongge
   type: vmess
   server: 155.117.215.15
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 12 - dongge
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -129,46 +137,20 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇩 BD 13 - dongge
-  type: vmess
-  server: 155.117.215.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 155.117.215.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇧🇩 BD 14 - dongge
-  type: vmess
-  server: 155.117.215.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 15 - dongge
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇩 BD 16 - dongge
   type: ss
   server: 155.117.215.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇩 BD 17 - dongge
+- name: 🇧🇩 BD 15 - dongge
   type: vmess
   server: 155.117.215.8
   port: 1270
@@ -178,18 +160,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇩 BD 18 - dongge
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -210,9 +181,6 @@ proxy-groups:
   - 🇧🇩 BD 13 - dongge
   - 🇧🇩 BD 14 - dongge
   - 🇧🇩 BD 15 - dongge
-  - 🇧🇩 BD 16 - dongge
-  - 🇧🇩 BD 17 - dongge
-  - 🇧🇩 BD 18 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -233,8 +201,5 @@ proxy-groups:
   - 🇧🇩 BD 13 - dongge
   - 🇧🇩 BD 14 - dongge
   - 🇧🇩 BD 15 - dongge
-  - 🇧🇩 BD 16 - dongge
-  - 🇧🇩 BD 17 - dongge
-  - 🇧🇩 BD 18 - dongge
 rules:
 - MATCH,PROXIES
