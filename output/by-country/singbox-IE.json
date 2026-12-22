@@ -6,14 +6,26 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇪 IE 01 - dongge"
+        "🇮🇪 IE 01 - dongge",
+        "🇮🇪 IE 02 - dongge",
+        "🇮🇪 IE 03 - dongge",
+        "🇮🇪 IE 04 - dongge",
+        "🇮🇪 IE 05 - dongge",
+        "🇮🇪 IE 06 - dongge",
+        "🇮🇪 IE 07 - dongge"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇪 IE 01 - dongge"
+        "🇮🇪 IE 01 - dongge",
+        "🇮🇪 IE 02 - dongge",
+        "🇮🇪 IE 03 - dongge",
+        "🇮🇪 IE 04 - dongge",
+        "🇮🇪 IE 05 - dongge",
+        "🇮🇪 IE 06 - dongge",
+        "🇮🇪 IE 07 - dongge"
       ],
       "url": "https://www.google.com/generate_204"
     },
