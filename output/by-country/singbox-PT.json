@@ -6,14 +6,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇹 PT 01 - dongge"
+        "🇵🇹 PT 01 - dongge",
+        "🇵🇹 PT 02 - dongge",
+        "🇵🇹 PT 03 - dongge",
+        "🇵🇹 PT 04 - dongge",
+        "🇵🇹 PT 05 - dongge",
+        "🇵🇹 PT 06 - dongge"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇹 PT 01 - dongge"
+        "🇵🇹 PT 01 - dongge",
+        "🇵🇹 PT 02 - dongge",
+        "🇵🇹 PT 03 - dongge",
+        "🇵🇹 PT 04 - dongge",
+        "🇵🇹 PT 05 - dongge",
+        "🇵🇹 PT 06 - dongge"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇷 AR 01 - dongge"
+        "🇦🇷 AR 01 - dongge",
+        "🇦🇷 AR 02 - dongge",
+        "🇦🇷 AR 03 - dongge"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇷 AR 01 - dongge"
+        "🇦🇷 AR 01 - dongge",
+        "🇦🇷 AR 02 - dongge",
+        "🇦🇷 AR 03 - dongge"
       ],
       "url": "https://www.google.com/generate_204"
     },
