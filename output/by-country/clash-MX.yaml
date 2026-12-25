@@ -5,6 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - dongge
+  type: ss
+  server: 151.242.20.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 02 - dongge
+  type: vmess
+  server: 151.242.20.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 03 - dongge
+  type: vmess
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 04 - dongge
   type: vmess
   server: 151.242.20.8
   port: 1270
@@ -15,32 +44,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 02 - dongge
+- name: 🇲🇽 MX 05 - dongge
   type: ss
   server: 151.242.20.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇽 MX 03 - dongge
+- name: 🇲🇽 MX 06 - dongge
   type: ss
   server: 151.242.20.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇽 MX 04 - dongge
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇲🇽 MX 07 - dongge
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 05 - dongge
+- name: 🇲🇽 MX 08 - dongge
   type: vmess
   server: 151.242.20.24
   port: 11371
@@ -51,13 +76,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 06 - dongge
-  type: ss
-  server: 151.242.20.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇽 MX 09 - dongge
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,6 +98,9 @@ proxy-groups:
   - 🇲🇽 MX 04 - dongge
   - 🇲🇽 MX 05 - dongge
   - 🇲🇽 MX 06 - dongge
+  - 🇲🇽 MX 07 - dongge
+  - 🇲🇽 MX 08 - dongge
+  - 🇲🇽 MX 09 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -80,5 +112,8 @@ proxy-groups:
   - 🇲🇽 MX 04 - dongge
   - 🇲🇽 MX 05 - dongge
   - 🇲🇽 MX 06 - dongge
+  - 🇲🇽 MX 07 - dongge
+  - 🇲🇽 MX 08 - dongge
+  - 🇲🇽 MX 09 - dongge
 rules:
 - MATCH,PROXIES

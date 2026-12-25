@@ -6,26 +6,125 @@ log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - dongge
   type: ss
-  server: 103.14.27.77
+  server: 151.244.213.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 02 - dongge
-  type: ss
-  server: 103.14.27.239
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
 - name: 🇧🇷 BR 03 - dongge
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 04 - dongge
   type: ss
-  server: 103.14.27.185
+  server: 151.244.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 04 - dongge
+- name: 🇧🇷 BR 05 - dongge
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇧🇷 BR 06 - dongge
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 07 - dongge
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 08 - dongge
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 09 - dongge
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 10 - dongge
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 11 - dongge
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.62
+- name: 🇧🇷 BR 12 - dongge
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 13 - dongge
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -36,6 +135,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇧🇷 BR 14 - dongge
+  type: ss
+  server: 103.14.27.77
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 15 - dongge
+  type: ss
+  server: 103.14.27.239
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,6 +158,17 @@ proxy-groups:
   - 🇧🇷 BR 02 - dongge
   - 🇧🇷 BR 03 - dongge
   - 🇧🇷 BR 04 - dongge
+  - 🇧🇷 BR 05 - dongge
+  - 🇧🇷 BR 06 - dongge
+  - 🇧🇷 BR 07 - dongge
+  - 🇧🇷 BR 08 - dongge
+  - 🇧🇷 BR 09 - dongge
+  - 🇧🇷 BR 10 - dongge
+  - 🇧🇷 BR 11 - dongge
+  - 🇧🇷 BR 12 - dongge
+  - 🇧🇷 BR 13 - dongge
+  - 🇧🇷 BR 14 - dongge
+  - 🇧🇷 BR 15 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,5 +178,16 @@ proxy-groups:
   - 🇧🇷 BR 02 - dongge
   - 🇧🇷 BR 03 - dongge
   - 🇧🇷 BR 04 - dongge
+  - 🇧🇷 BR 05 - dongge
+  - 🇧🇷 BR 06 - dongge
+  - 🇧🇷 BR 07 - dongge
+  - 🇧🇷 BR 08 - dongge
+  - 🇧🇷 BR 09 - dongge
+  - 🇧🇷 BR 10 - dongge
+  - 🇧🇷 BR 11 - dongge
+  - 🇧🇷 BR 12 - dongge
+  - 🇧🇷 BR 13 - dongge
+  - 🇧🇷 BR 14 - dongge
+  - 🇧🇷 BR 15 - dongge
 rules:
 - MATCH,PROXIES
