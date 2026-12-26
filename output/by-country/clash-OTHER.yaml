@@ -6,35 +6,104 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - dongge
   type: vless
-  server: 172.67.161.104
+  server: 104.27.124.133
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
   network: ws
   ws-opts:
-    path: /
+    path: /api/ws
     headers:
-      Host: xx.jimobenpao.com
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
 - name: 🌐 其他地区 (Other) 02 - dongge
   type: vless
-  server: 104.18.99.69
+  server: 104.21.14.232
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 03 - dongge
+  type: vless
+  server: 104.27.110.37
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  network: ws
+  ws-opts:
+    path: /api/ws
+    headers:
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+- name: 🌐 其他地区 (Other) 04 - dongge
+  type: vless
+  server: 104.18.41.190
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
+- name: 🌐 其他地区 (Other) 05 - dongge
+  type: vless
+  server: 104.20.28.233
+  port: 443
+  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: e33xr.qzz.io
+  network: ws
+  ws-opts:
+    path: /id-amz
+    headers:
+      Host: e33xr.qzz.io
+- name: 🌐 其他地区 (Other) 06 - dongge
+  type: vless
+  server: 172.64.149.65
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 03 - dongge
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+- name: 🌐 其他地区 (Other) 07 - dongge
   type: vless
-  server: 172.67.156.147
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: 🌐 其他地区 (Other) 08 - dongge
+  type: vless
+  server: 104.21.219.160
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -43,12 +112,54 @@ proxies:
   servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /tyxyws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 04 - dongge
+- name: 🌐 其他地区 (Other) 09 - dongge
   type: vless
-  server: 173.245.49.24
+  server: 172.64.147.154
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+- name: 🌐 其他地区 (Other) 10 - dongge
+  type: vless
+  server: 172.67.160.192
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/103.101.153.32:443
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 11 - dongge
+  type: vless
+  server: 172.67.145.14
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  network: ws
+  ws-opts:
+    path: /api/ws
+    headers:
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+- name: 🌐 其他地区 (Other) 12 - dongge
+  type: vless
+  server: 104.21.83.94
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -60,9 +171,9 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 05 - dongge
+- name: 🌐 其他地区 (Other) 13 - dongge
   type: vless
-  server: 172.64.156.164
+  server: www.npmjs.com
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -74,20 +185,77 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 06 - dongge
+- name: 🌐 其他地区 (Other) 14 - dongge
+  type: vmess
+  server: 172.67.187.145
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 15 - dongge
   type: vless
-  server: 104.17.139.125
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  server: 104.17.145.43
+  port: 8443
+  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: uk.safebridge.ir
   network: ws
   ws-opts:
-    path: /
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
-      Host: xx.jimobenpao.com
+      Host: uk.safebridge.ir
+- name: 🌐 其他地区 (Other) 16 - dongge
+  type: vless
+  server: 172.67.160.192
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 17 - dongge
+  type: vless
+  server: 104.21.73.135
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  network: ws
+  ws-opts:
+    path: /api/ws
+    headers:
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+- name: 🌐 其他地区 (Other) 18 - dongge
+  type: vless
+  server: 172.64.146.66
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
 proxy-groups:
 - name: PROXIES
   type: select
@@ -99,6 +267,18 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - dongge
   - 🌐 其他地区 (Other) 05 - dongge
   - 🌐 其他地区 (Other) 06 - dongge
+  - 🌐 其他地区 (Other) 07 - dongge
+  - 🌐 其他地区 (Other) 08 - dongge
+  - 🌐 其他地区 (Other) 09 - dongge
+  - 🌐 其他地区 (Other) 10 - dongge
+  - 🌐 其他地区 (Other) 11 - dongge
+  - 🌐 其他地区 (Other) 12 - dongge
+  - 🌐 其他地区 (Other) 13 - dongge
+  - 🌐 其他地区 (Other) 14 - dongge
+  - 🌐 其他地区 (Other) 15 - dongge
+  - 🌐 其他地区 (Other) 16 - dongge
+  - 🌐 其他地区 (Other) 17 - dongge
+  - 🌐 其他地区 (Other) 18 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -110,5 +290,17 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - dongge
   - 🌐 其他地区 (Other) 05 - dongge
   - 🌐 其他地区 (Other) 06 - dongge
+  - 🌐 其他地区 (Other) 07 - dongge
+  - 🌐 其他地区 (Other) 08 - dongge
+  - 🌐 其他地区 (Other) 09 - dongge
+  - 🌐 其他地区 (Other) 10 - dongge
+  - 🌐 其他地区 (Other) 11 - dongge
+  - 🌐 其他地区 (Other) 12 - dongge
+  - 🌐 其他地区 (Other) 13 - dongge
+  - 🌐 其他地区 (Other) 14 - dongge
+  - 🌐 其他地区 (Other) 15 - dongge
+  - 🌐 其他地区 (Other) 16 - dongge
+  - 🌐 其他地区 (Other) 17 - dongge
+  - 🌐 其他地区 (Other) 18 - dongge
 rules:
 - MATCH,PROXIES
