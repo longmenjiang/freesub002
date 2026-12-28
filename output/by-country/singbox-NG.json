@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇬 NG 01 - dongge"
+        "🇳🇬 NG 01 - dongge",
+        "🇳🇬 NG 02 - dongge"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇬 NG 01 - dongge"
+        "🇳🇬 NG 01 - dongge",
+        "🇳🇬 NG 02 - dongge"
       ],
       "url": "https://www.google.com/generate_204"
     },

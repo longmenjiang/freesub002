@@ -5,19 +5,301 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - dongge
+  type: vmess
+  server: 82.152.192.167
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.167
+- name: 🇧🇪 BE 02 - dongge
+  type: vmess
+  server: 82.152.192.209
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.209
+- name: 🇧🇪 BE 03 - dongge
+  type: vmess
+  server: 82.152.192.43
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.43
+- name: 🇧🇪 BE 04 - dongge
+  type: vmess
+  server: 82.152.192.177
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.177
+- name: 🇧🇪 BE 05 - dongge
+  type: vmess
+  server: 82.152.192.92
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.92
+- name: 🇧🇪 BE 06 - dongge
+  type: vmess
+  server: 82.152.192.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.161
+- name: 🇧🇪 BE 07 - dongge
+  type: vmess
+  server: 82.152.192.249
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.249
+- name: 🇧🇪 BE 08 - dongge
+  type: vmess
+  server: 188.191.111.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 188.191.111.6
+- name: 🇧🇪 BE 09 - dongge
+  type: vmess
+  server: 188.191.111.28
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 10 - dongge
+  type: vmess
+  server: 82.152.192.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.110
+- name: 🇧🇪 BE 11 - dongge
+  type: ss
+  server: 188.191.111.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 12 - dongge
+  type: vmess
+  server: 188.191.111.26
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 188.191.111.26
+- name: 🇧🇪 BE 13 - dongge
+  type: vmess
+  server: 82.152.192.108
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.108
+- name: 🇧🇪 BE 14 - dongge
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 15 - dongge
+  type: vmess
+  server: 188.191.111.16
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 188.191.111.16
+- name: 🇧🇪 BE 16 - dongge
+  type: vmess
+  server: 82.152.192.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.153
+- name: 🇧🇪 BE 17 - dongge
+  type: vmess
+  server: 82.152.192.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.225
+- name: 🇧🇪 BE 18 - dongge
+  type: ss
+  server: 188.191.111.49
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 19 - dongge
+  type: vmess
+  server: 82.152.192.50
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.50
+- name: 🇧🇪 BE 20 - dongge
+  type: vmess
+  server: 82.152.192.183
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.183
+- name: 🇧🇪 BE 21 - dongge
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.118
+- name: 🇧🇪 BE 22 - dongge
   type: ss
   server: 188.191.111.29
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇪 BE 02 - dongge
-  type: ss
-  server: 82.152.192.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 BE 23 - dongge
+  type: vmess
+  server: 188.191.111.18
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 188.191.111.18
+- name: 🇧🇪 BE 24 - dongge
+  type: vmess
+  server: 188.191.111.48
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 25 - dongge
+  type: vmess
+  server: 82.152.192.207
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.207
+- name: 🇧🇪 BE 26 - dongge
+  type: vmess
+  server: 82.152.192.94
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.94
+- name: 🇧🇪 BE 27 - dongge
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.64
+- name: 🇧🇪 BE 28 - dongge
+  type: vmess
+  server: 82.152.192.201
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.201
 proxy-groups:
 - name: PROXIES
   type: select
@@ -25,6 +307,32 @@ proxy-groups:
   - AUTO
   - 🇧🇪 BE 01 - dongge
   - 🇧🇪 BE 02 - dongge
+  - 🇧🇪 BE 03 - dongge
+  - 🇧🇪 BE 04 - dongge
+  - 🇧🇪 BE 05 - dongge
+  - 🇧🇪 BE 06 - dongge
+  - 🇧🇪 BE 07 - dongge
+  - 🇧🇪 BE 08 - dongge
+  - 🇧🇪 BE 09 - dongge
+  - 🇧🇪 BE 10 - dongge
+  - 🇧🇪 BE 11 - dongge
+  - 🇧🇪 BE 12 - dongge
+  - 🇧🇪 BE 13 - dongge
+  - 🇧🇪 BE 14 - dongge
+  - 🇧🇪 BE 15 - dongge
+  - 🇧🇪 BE 16 - dongge
+  - 🇧🇪 BE 17 - dongge
+  - 🇧🇪 BE 18 - dongge
+  - 🇧🇪 BE 19 - dongge
+  - 🇧🇪 BE 20 - dongge
+  - 🇧🇪 BE 21 - dongge
+  - 🇧🇪 BE 22 - dongge
+  - 🇧🇪 BE 23 - dongge
+  - 🇧🇪 BE 24 - dongge
+  - 🇧🇪 BE 25 - dongge
+  - 🇧🇪 BE 26 - dongge
+  - 🇧🇪 BE 27 - dongge
+  - 🇧🇪 BE 28 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -32,5 +340,31 @@ proxy-groups:
   proxies:
   - 🇧🇪 BE 01 - dongge
   - 🇧🇪 BE 02 - dongge
+  - 🇧🇪 BE 03 - dongge
+  - 🇧🇪 BE 04 - dongge
+  - 🇧🇪 BE 05 - dongge
+  - 🇧🇪 BE 06 - dongge
+  - 🇧🇪 BE 07 - dongge
+  - 🇧🇪 BE 08 - dongge
+  - 🇧🇪 BE 09 - dongge
+  - 🇧🇪 BE 10 - dongge
+  - 🇧🇪 BE 11 - dongge
+  - 🇧🇪 BE 12 - dongge
+  - 🇧🇪 BE 13 - dongge
+  - 🇧🇪 BE 14 - dongge
+  - 🇧🇪 BE 15 - dongge
+  - 🇧🇪 BE 16 - dongge
+  - 🇧🇪 BE 17 - dongge
+  - 🇧🇪 BE 18 - dongge
+  - 🇧🇪 BE 19 - dongge
+  - 🇧🇪 BE 20 - dongge
+  - 🇧🇪 BE 21 - dongge
+  - 🇧🇪 BE 22 - dongge
+  - 🇧🇪 BE 23 - dongge
+  - 🇧🇪 BE 24 - dongge
+  - 🇧🇪 BE 25 - dongge
+  - 🇧🇪 BE 26 - dongge
+  - 🇧🇪 BE 27 - dongge
+  - 🇧🇪 BE 28 - dongge
 rules:
 - MATCH,PROXIES
