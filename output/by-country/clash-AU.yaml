@@ -12,13 +12,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 02 - dongge
-  type: ss
-  server: 158.173.18.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 03 - dongge
   type: vmess
   server: 158.173.18.208
   port: 1270
@@ -29,6 +22,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 03 - dongge
+  type: ss
+  server: 158.173.18.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 04 - dongge
   type: vless
   server: 203.57.51.177
@@ -43,26 +43,13 @@ proxies:
     headers:
       Host: 203.57.51.177
 - name: 🇦🇺 澳大利亚 (Australia) 05 - dongge
-  type: vless
-  server: 203.57.51.177
-  port: 8443
-  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 203.57.51.177
-- name: 🇦🇺 澳大利亚 (Australia) 06 - dongge
   type: ss
-  server: 158.173.18.9
+  server: 158.173.18.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 07 - dongge
+- name: 🇦🇺 澳大利亚 (Australia) 06 - dongge
   type: vless
   server: 203.57.51.177
   port: 8443
@@ -75,18 +62,7 @@ proxies:
     path: /
     headers:
       Host: 203.57.51.177
-- name: 🇦🇺 澳大利亚 (Australia) 08 - dongge
-  type: vmess
-  server: 158.173.18.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇺 澳大利亚 (Australia) 09 - dongge
+- name: 🇦🇺 澳大利亚 (Australia) 07 - dongge
   type: vmess
   server: 158.173.18.208
   port: 1270
@@ -96,15 +72,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇺 澳大利亚 (Australia) 10 - dongge
-  type: ss
-  server: 158.173.18.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 11 - dongge
+  servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 08 - dongge
   type: vmess
   server: 158.173.18.208
   port: 1270
@@ -128,9 +97,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 06 - dongge
   - 🇦🇺 澳大利亚 (Australia) 07 - dongge
   - 🇦🇺 澳大利亚 (Australia) 08 - dongge
-  - 🇦🇺 澳大利亚 (Australia) 09 - dongge
-  - 🇦🇺 澳大利亚 (Australia) 10 - dongge
-  - 🇦🇺 澳大利亚 (Australia) 11 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -144,8 +110,5 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 06 - dongge
   - 🇦🇺 澳大利亚 (Australia) 07 - dongge
   - 🇦🇺 澳大利亚 (Australia) 08 - dongge
-  - 🇦🇺 澳大利亚 (Australia) 09 - dongge
-  - 🇦🇺 澳大利亚 (Australia) 10 - dongge
-  - 🇦🇺 澳大利亚 (Australia) 11 - dongge
 rules:
 - MATCH,PROXIES

@@ -6,20 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇴 RO 01 - dongge",
-        "🇷🇴 RO 02 - dongge",
-        "🇷🇴 RO 03 - dongge",
-        "🇷🇴 RO 04 - dongge"
+        "🇯🇵 日本 (Japan) 01 (家宽) - dongge"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇴 RO 01 - dongge",
-        "🇷🇴 RO 02 - dongge",
-        "🇷🇴 RO 03 - dongge",
-        "🇷🇴 RO 04 - dongge"
+        "🇯🇵 日本 (Japan) 01 (家宽) - dongge"
       ],
       "url": "https://www.google.com/generate_204"
     },
