@@ -5,214 +5,41 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - dongge
-  type: vmess
-  server: 178.93.91.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 178.93.91.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.91.8
 - name: 🇫🇷 法国 (France) 02 - dongge
-  type: vmess
-  server: 91.134.35.19
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 178.92.58.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 91.134.35.19
 - name: 🇫🇷 法国 (France) 03 - dongge
-  type: ss
-  server: 46.105.222.154
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 04 - dongge
-  type: vmess
-  server: 57.131.151.126
-  port: 4443
-  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇷 法国 (France) 05 - dongge
-  type: ss
-  server: 23.162.152.127
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 06 - dongge
-  type: ss
-  server: 178.92.58.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 07 - dongge
   type: ss
   server: 172.99.189.79
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 08 - dongge
+- name: 🇫🇷 法国 (France) 04 - dongge
   type: ss
-  server: 172.99.189.190
+  server: 38.109.228.53
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 09 - dongge
+- name: 🇫🇷 法国 (France) 05 - dongge
   type: ss
-  server: 23.162.152.22
+  server: 172.99.189.181
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 10 - dongge
-  type: ss
-  server: 167.17.64.132
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 11 - dongge
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 162.19.82.57
-- name: 🇫🇷 法国 (France) 12 - dongge
-  type: ss
-  server: 38.109.228.110
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 13 - dongge
-  type: vmess
-  server: 57.131.151.126
-  port: 4443
-  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇷 法国 (France) 14 - dongge
-  type: ss
-  server: 167.17.64.87
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 15 - dongge
-  type: vmess
-  server: 172.99.189.179
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 172.99.189.179
-- name: 🇫🇷 法国 (France) 16 - dongge
-  type: ss
-  server: 46.105.222.156
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 17 - dongge
-  type: vmess
-  server: 46.105.222.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 46.105.222.153
-- name: 🇫🇷 法国 (France) 18 - dongge
-  type: vmess
-  server: 57.131.151.126
-  port: 4443
-  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇷 法国 (France) 19 - dongge
-  type: ss
-  server: 167.17.64.175
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 20 - dongge
-  type: ss
-  server: 172.99.189.214
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 21 - dongge
-  type: ss
-  server: 79.127.169.139
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 22 - dongge
-  type: ss
-  server: 38.109.228.210
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 23 - dongge
-  type: ss
-  server: 38.109.228.202
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 24 - dongge
-  type: vmess
-  server: 23.162.152.123
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 23.162.152.123
-- name: 🇫🇷 法国 (France) 25 - dongge
-  type: ss
-  server: 54.36.209.221
-  port: 22
-  cipher: chacha20-ietf-poly1305
-  password: rvwD6ST56X0IqCVxinkkz7
-  udp: true
-- name: 🇫🇷 法国 (France) 26 - dongge
+- name: 🇫🇷 法国 (France) 06 - dongge
   type: vless
   server: 15.224.250.59
   port: 443
@@ -226,111 +53,481 @@ proxies:
     path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
     headers:
       Host: 15.224.250.59
-- name: 🇫🇷 法国 (France) 27 - dongge
+- name: 🇫🇷 法国 (France) 07 - dongge
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 08 - dongge
+  type: ss
+  server: 172.99.189.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 09 - dongge
   type: vmess
-  server: 57.131.151.126
-  port: 4443
-  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
+  server: 178.92.58.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-- name: 🇫🇷 法国 (France) 28 - dongge
+  servername: 178.92.58.44
+- name: 🇫🇷 法国 (France) 10 - dongge
+  type: vmess
+  server: 178.92.58.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.92.58.8
+- name: 🇫🇷 法国 (France) 11 - dongge
   type: ss
-  server: 178.92.58.36
+  server: 167.17.64.137
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 29 - dongge
+- name: 🇫🇷 法国 (France) 12 - dongge
   type: ss
-  server: 38.109.228.37
+  server: 91.134.35.106
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 30 - dongge
+- name: 🇫🇷 法国 (France) 13 - dongge
   type: ss
-  server: 141.94.154.95
+  server: 172.99.189.214
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 31 - dongge
-  type: ss
-  server: 167.17.64.128
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 32 - dongge
-  type: ss
-  server: 167.17.64.253
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 33 - dongge
+- name: 🇫🇷 法国 (France) 14 - dongge
   type: ss
   server: 38.109.228.162
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 34 - dongge
+- name: 🇫🇷 法国 (France) 15 - dongge
+  type: ss
+  server: 38.109.228.202
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 16 - dongge
   type: vmess
-  server: 57.131.151.126
-  port: 4443
-  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
+  server: 38.109.228.21
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 17 - dongge
+  type: vmess
+  server: 54.37.131.126
+  port: 80
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇫🇷 法国 (France) 35 - dongge
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+- name: 🇫🇷 法国 (France) 18 - dongge
+  type: ss
+  server: 91.134.35.7
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 19 - dongge
+  type: ss
+  server: 167.17.64.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 20 - dongge
+  type: ss
+  server: 172.99.189.190
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 21 - dongge
+  type: vmess
+  server: 167.17.64.193
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 22 - dongge
+  type: ss
+  server: 79.137.99.183
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 23 - dongge
   type: ss
   server: 38.109.228.144
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 36 - dongge
+- name: 🇫🇷 法国 (France) 24 - dongge
   type: ss
-  server: 167.17.64.22
+  server: 167.17.64.16
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 37 - dongge
+- name: 🇫🇷 法国 (France) 25 - dongge
+  type: ss
+  server: 141.94.154.95
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 26 - dongge
+  type: ss
+  server: 167.17.64.2
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 27 - dongge
   type: ss
   server: 46.105.222.156
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 38 - dongge
+- name: 🇫🇷 法国 (France) 28 - dongge
+  type: vmess
+  server: 162.19.82.57
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 162.19.82.57
+- name: 🇫🇷 法国 (France) 29 - dongge
+  type: ss
+  server: 167.17.64.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 30 - dongge
   type: ss
   server: 172.99.189.142
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇫🇷 法国 (France) 31 - dongge
+  type: ss
+  server: 167.17.64.132
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 32 - dongge
+  type: vmess
+  server: 167.17.64.54
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 33 - dongge
+  type: ss
+  server: 172.99.189.167
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 34 - dongge
+  type: vmess
+  server: 23.162.152.28
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 35 - dongge
+  type: vmess
+  server: 23.162.152.123
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 23.162.152.123
+- name: 🇫🇷 法国 (France) 36 - dongge
+  type: ss
+  server: 167.17.64.87
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 37 - dongge
+  type: vmess
+  server: 178.93.91.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.91.17
+- name: 🇫🇷 法国 (France) 38 - dongge
+  type: vmess
+  server: 172.99.189.239
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇫🇷 法国 (France) 39 - dongge
   type: ss
-  server: 178.93.91.18
+  server: 167.17.64.132
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 40 - dongge
   type: ss
-  server: 167.17.64.27
+  server: 38.109.228.210
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 41 - dongge
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 42 - dongge
+  type: ss
+  server: 38.109.228.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 43 - dongge
+  type: ss
+  server: 38.109.228.177
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 44 - dongge
+  type: vmess
+  server: 38.109.228.232
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 45 - dongge
+  type: vless
+  server: 15.224.250.59
+  port: 443
+  uuid: 7122b26b-d44f-4013-84c7-be94e324dea7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws96-2b5b.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
+    headers:
+      Host: 15.224.250.59
+- name: 🇫🇷 法国 (France) 46 - dongge
+  type: ss
+  server: 178.92.58.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 47 - dongge
+  type: vmess
+  server: 178.92.58.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 48 - dongge
+  type: ss
+  server: 172.99.189.172
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 49 - dongge
+  type: ss
+  server: 23.162.152.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 50 - dongge
+  type: ss
+  server: 57.128.126.34
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 51 - dongge
+  type: ss
+  server: 54.36.209.221
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: rvwD6ST56X0IqCVxinkkz7
+  udp: true
+- name: 🇫🇷 法国 (France) 52 - dongge
+  type: ss
+  server: 167.17.64.253
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 53 - dongge
+  type: vmess
+  server: 91.134.35.106
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 54 - dongge
+  type: vmess
+  server: 38.109.228.180
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 55 - dongge
+  type: ss
+  server: 38.109.228.149
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 56 - dongge
+  type: ss
+  server: 167.17.64.89
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 57 - dongge
+  type: ss
+  server: 79.127.169.139
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 58 - dongge
+  type: ss
+  server: 167.17.64.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 59 - dongge
+  type: ss
+  server: 167.17.64.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 60 - dongge
+  type: ss
+  server: 46.105.222.154
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 61 - dongge
+  type: vmess
+  server: 178.93.91.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.91.8
+- name: 🇫🇷 法国 (France) 62 - dongge
+  type: ss
+  server: 46.105.222.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 63 - dongge
+  type: ss
+  server: 46.105.222.156
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 64 - dongge
   type: vmess
   server: 46.105.222.157
   port: 1270
@@ -341,17 +538,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 46.105.222.157
-- name: 🇫🇷 法国 (France) 42 - dongge
-  type: vmess
-  server: 178.92.58.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇫🇷 法国 (France) 65 - dongge
+  type: ss
+  server: 57.128.184.79
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+- name: 🇫🇷 法国 (France) 66 - dongge
+  type: ss
+  server: 79.127.169.139
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -399,6 +599,30 @@ proxy-groups:
   - 🇫🇷 法国 (France) 40 - dongge
   - 🇫🇷 法国 (France) 41 - dongge
   - 🇫🇷 法国 (France) 42 - dongge
+  - 🇫🇷 法国 (France) 43 - dongge
+  - 🇫🇷 法国 (France) 44 - dongge
+  - 🇫🇷 法国 (France) 45 - dongge
+  - 🇫🇷 法国 (France) 46 - dongge
+  - 🇫🇷 法国 (France) 47 - dongge
+  - 🇫🇷 法国 (France) 48 - dongge
+  - 🇫🇷 法国 (France) 49 - dongge
+  - 🇫🇷 法国 (France) 50 - dongge
+  - 🇫🇷 法国 (France) 51 - dongge
+  - 🇫🇷 法国 (France) 52 - dongge
+  - 🇫🇷 法国 (France) 53 - dongge
+  - 🇫🇷 法国 (France) 54 - dongge
+  - 🇫🇷 法国 (France) 55 - dongge
+  - 🇫🇷 法国 (France) 56 - dongge
+  - 🇫🇷 法国 (France) 57 - dongge
+  - 🇫🇷 法国 (France) 58 - dongge
+  - 🇫🇷 法国 (France) 59 - dongge
+  - 🇫🇷 法国 (France) 60 - dongge
+  - 🇫🇷 法国 (France) 61 - dongge
+  - 🇫🇷 法国 (France) 62 - dongge
+  - 🇫🇷 法国 (France) 63 - dongge
+  - 🇫🇷 法国 (France) 64 - dongge
+  - 🇫🇷 法国 (France) 65 - dongge
+  - 🇫🇷 法国 (France) 66 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -446,5 +670,29 @@ proxy-groups:
   - 🇫🇷 法国 (France) 40 - dongge
   - 🇫🇷 法国 (France) 41 - dongge
   - 🇫🇷 法国 (France) 42 - dongge
+  - 🇫🇷 法国 (France) 43 - dongge
+  - 🇫🇷 法国 (France) 44 - dongge
+  - 🇫🇷 法国 (France) 45 - dongge
+  - 🇫🇷 法国 (France) 46 - dongge
+  - 🇫🇷 法国 (France) 47 - dongge
+  - 🇫🇷 法国 (France) 48 - dongge
+  - 🇫🇷 法国 (France) 49 - dongge
+  - 🇫🇷 法国 (France) 50 - dongge
+  - 🇫🇷 法国 (France) 51 - dongge
+  - 🇫🇷 法国 (France) 52 - dongge
+  - 🇫🇷 法国 (France) 53 - dongge
+  - 🇫🇷 法国 (France) 54 - dongge
+  - 🇫🇷 法国 (France) 55 - dongge
+  - 🇫🇷 法国 (France) 56 - dongge
+  - 🇫🇷 法国 (France) 57 - dongge
+  - 🇫🇷 法国 (France) 58 - dongge
+  - 🇫🇷 法国 (France) 59 - dongge
+  - 🇫🇷 法国 (France) 60 - dongge
+  - 🇫🇷 法国 (France) 61 - dongge
+  - 🇫🇷 法国 (France) 62 - dongge
+  - 🇫🇷 法国 (France) 63 - dongge
+  - 🇫🇷 法国 (France) 64 - dongge
+  - 🇫🇷 法国 (France) 65 - dongge
+  - 🇫🇷 法国 (France) 66 - dongge
 rules:
 - MATCH,PROXIES
