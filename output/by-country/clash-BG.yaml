@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.17
+  servername: ''
 - name: 🇧🇬 BG 02 - dongge
   type: vmess
   server: 82.22.99.15
@@ -25,8 +25,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.15
+  servername: ''
 - name: 🇧🇬 BG 03 - dongge
+  type: ss
+  server: 82.22.99.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇬 BG 04 - dongge
   type: vmess
   server: 82.22.99.15
   port: 11371
@@ -36,8 +43,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇬 BG 04 - dongge
+  servername: None
+- name: 🇧🇬 BG 05 - dongge
   type: vmess
   server: 82.22.99.8
   port: 1270
@@ -48,7 +55,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇬 BG 05 - dongge
+- name: 🇧🇬 BG 06 - dongge
   type: vmess
   server: 82.22.99.6
   port: 11371
@@ -59,35 +66,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇬 BG 06 - dongge
-  type: ss
-  server: 82.22.99.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇬 BG 07 - dongge
-  type: vmess
-  server: 82.22.99.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇬 BG 08 - dongge
-  type: vmess
-  server: 82.22.99.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -99,8 +77,6 @@ proxy-groups:
   - 🇧🇬 BG 04 - dongge
   - 🇧🇬 BG 05 - dongge
   - 🇧🇬 BG 06 - dongge
-  - 🇧🇬 BG 07 - dongge
-  - 🇧🇬 BG 08 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -112,7 +88,5 @@ proxy-groups:
   - 🇧🇬 BG 04 - dongge
   - 🇧🇬 BG 05 - dongge
   - 🇧🇬 BG 06 - dongge
-  - 🇧🇬 BG 07 - dongge
-  - 🇧🇬 BG 08 - dongge
 rules:
 - MATCH,PROXIES
