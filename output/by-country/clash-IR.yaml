@@ -1,0 +1,32 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇮🇷 IR 01 - dongge
+  type: vless
+  server: robin.wingerdt.org
+  port: 64815
+  uuid: 1131f6fc-d8fe-41f7-afa5-dd50e46b7f66
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 59Fl4mMEYwB2pOcBZzX4Bdd0OA4xG8BXjd73RtER_QQ
+  servername: radar.arvancloud.ir
+  client-fingerprint: chrome
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇮🇷 IR 01 - dongge
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇷 IR 01 - dongge
+rules:
+- MATCH,PROXIES

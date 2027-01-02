@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - dongge
   type: vmess
-  server: 178.95.224.6
-  port: 11371
+  server: 84.20.4.84
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,15 +17,15 @@ proxies:
   servername: ''
 - name: 🇵🇱 PL 02 - dongge
   type: vmess
-  server: 178.95.224.8
-  port: 1270
+  server: 178.95.224.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇵🇱 PL 03 - dongge
   type: ss
   server: 84.20.4.84
@@ -47,7 +47,7 @@ proxies:
   client-fingerprint: chrome
 - name: 🇵🇱 PL 05 - dongge
   type: vmess
-  server: 84.20.4.84
+  server: 178.95.224.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -55,19 +55,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇵🇱 PL 06 - dongge
-  type: vmess
-  server: 178.95.224.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: None
-- name: 🇵🇱 PL 07 - dongge
+- name: 🇵🇱 PL 06 - dongge
   type: ss
   server: 178.95.224.9
   port: 19999
@@ -85,7 +74,6 @@ proxy-groups:
   - 🇵🇱 PL 04 - dongge
   - 🇵🇱 PL 05 - dongge
   - 🇵🇱 PL 06 - dongge
-  - 🇵🇱 PL 07 - dongge
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -97,6 +85,5 @@ proxy-groups:
   - 🇵🇱 PL 04 - dongge
   - 🇵🇱 PL 05 - dongge
   - 🇵🇱 PL 06 - dongge
-  - 🇵🇱 PL 07 - dongge
 rules:
 - MATCH,PROXIES
